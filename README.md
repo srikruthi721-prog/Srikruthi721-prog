@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Srikruthi! 👋
 
-<!--
-**srikruthi721-prog/Srikruthi721-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 **II Year B.Tech Computer Science Engineering Student**
+Welcome to my GitHub profile!
+I'm a passionate Computer Science student interested in programming, software development, and cybersecurity. I enjoy learning new technologies, solving problems, finding errors in code, and improving my programming skills.
+### 🚀 About Me
+- 🎓 Currently pursuing B.Tech in Computer Science Engineering.
+- 💻 Interested in coding and software development.
+- 🔍 Enjoy debugging and solving programming problems.
+- 🔐 Passionate about Cybersecurity.
+- 🌱 Always learning and exploring new technologies.
+### 💻 Technical Skills
+- C
+- Python
+- Java
+- SQL
+- Oracle
+- HTML & CSS
+### 🎯 My Goals
+- Improve my programming skills.
+- Build real-world projects.
+- Explore cybersecurity.
+- Become a skilled Software Engineer.
+### 📌 Interests
+- Programming
+- Problem Solving
+- Web Development
+- Cybersecurity
+- Learning New Technologies
+⭐ "Learning every day, coding every step, growing every moment!"
+Thanks for visiting my profile! 😊
